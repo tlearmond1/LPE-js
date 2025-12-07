@@ -3,9 +3,9 @@
 A reusable Flutter package for Stripe payment sheets, providing a simple modal interface for card, bank, Apple Pay, and Google Pay payments.
 
 ## Features
-- Stripe Payment Sheet integration
-- Card, US bank, EU bank, Apple Pay, Google Pay support
 - Modal bottom sheet UI
+- Card, US bank, EU bank, Apple Pay, Google Pay support
+- Built on stripe.
 - Easy API for payment confirmation and result handling
 
 ## Installation
